@@ -232,6 +232,12 @@
   .catBody .cards-grid{padding:10px 0 6px}
   .catSec:not(.open) .catBody .card{animation:none}
 
+  /* ---------- section distinction: gray rail along the open dishes ---------- */
+  .catSec{margin-bottom:22px}
+  .catSec.open .catBody .cards-grid{margin:6px 0 2px 12px;padding:10px 0 6px 12px;border-left:2px solid var(--line);border-left-color:color-mix(in srgb,var(--muted) 45%,transparent)}
+  .catHead .lab b{white-space:normal;text-overflow:clip;line-height:1.1}  /* wrap instead of cutting the title with an ellipsis */
+  @media(max-width:440px){.catHead .lab b{font-size:clamp(15px,4.6vw,23px);letter-spacing:.05em}}
+
   /* ---------- glossary ---------- */
   .glossary{margin:28px 0 0}
   .glossary-toggle > .card-head .card-title h3{text-transform:uppercase;letter-spacing:.1em}
